@@ -1,0 +1,7 @@
+movie_list.pkl
+similarity.pkl
+tmdb_5000_credits.csv
+tmdb_5000_movies.csv
+dataset.zip
+__pycache__/
+*.log
